@@ -3,7 +3,7 @@
 
 package:
   name: r-eikosograms
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2edf9ea854c3ff9ded3da2fa10ee27fcc46d21d29fda4b154ccb3b4c017daf9f
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
